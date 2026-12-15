@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunvale Citizen Services Portal (Demo)</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="demo-banner" role="note">
+    DEMO DATA &mdash; Sunvale is a fictional city. This is a classroom prototype, not a real government system.
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#/home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Sunvale Citizen Services<small>Classroom demo</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" class="main-nav" aria-label="Main">
+        <a href="#/home" data-nav="home">Home</a>
+        <a href="#/report" data-nav="report">Report a Problem</a>
+        <a href="#/track" data-nav="track">Track Complaint</a>
+        <a href="#/assistant" data-nav="assistant">Ask the Assistant</a>
+        <a href="#/admin" data-nav="admin" class="nav-admin">Demo Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="emergency" role="alert">
+      <strong>Emergency?</strong> If anyone is in immediate danger, call your <strong>local emergency services</strong> now.
+      This demo portal does not send anyone to help.
+    </div>
+  </div>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript><p class="notice error">This portal needs JavaScript. Please turn it on in your browser.</p></noscript>
+    <div id="view" aria-live="polite"><p class="loading">Loading&hellip;</p></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Demo only. No real complaints are sent anywhere, no repairs are scheduled, and no one is dispatched.
+         Please use made-up names and demo emails (for example <em>name@example.com</em>).</p>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

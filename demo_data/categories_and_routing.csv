@@ -1,0 +1,8 @@
+category,department,default_priority,description
+Road Damage,Public Works Department,Medium,"Potholes, cracked roads, broken pavements, damaged speed bumps."
+Streetlight Failure,Electrical and Lighting Department,Medium,"Streetlights that are off, flickering or damaged."
+Garbage Problem,Sanitation Department,Medium,"Missed garbage pickup, overflowing bins, litter piles."
+Water Leakage,Water Supply Department,High,"Leaking pipes, burst mains, water running on the street."
+Blocked Drain,Drainage and Sewerage Department,High,"Blocked or overflowing drains, standing dirty water."
+Park and Public Space,Parks and Public Spaces Department,Low,"Broken benches, damaged playground items, untidy public parks."
+Other Civic Issue,General Services Desk,Low,Any civic issue that does not fit the other categories.
