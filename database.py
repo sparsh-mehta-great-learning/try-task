@@ -25,7 +25,8 @@ DEMO_DIR = os.path.join(BASE_DIR, "demo_data")
 
 def db_path():
     # Read at call time so tests can point to a temporary database.
-    return os.environ.get("SMARTCITY_DB", os.path.join(BASE_DIR, "smartcity.db"))
+    default = "/tmp/smartcity.db" if os.environ.get("VERCEL") else os.path.join(BASE_DIR, "smartcity.db")
+    return os.environ.get("SMARTCITY_DB", default)
 
 
 STATUSES = ["Submitted", "Under Review", "Assigned", "In Progress", "Resolved"]

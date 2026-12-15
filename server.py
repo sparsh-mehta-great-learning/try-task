@@ -30,7 +30,7 @@ import ai_features
 import database as db
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-UPLOAD_DIR = os.path.join(BASE_DIR, "uploads")
+UPLOAD_DIR = "/tmp/uploads" if os.environ.get("VERCEL") else os.path.join(BASE_DIR, "uploads")
 MAX_IMAGE_BYTES = 2 * 1024 * 1024          # 2 MB per photo
 ALLOWED_IMAGE_TYPES = {"jpg", "png", "webp"}
 DESC_MIN, DESC_MAX, CLAR_MAX = 10, 1000, 600
